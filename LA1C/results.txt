@@ -1,0 +1,24 @@
+LA1C RESULTS - Plain HTML vs Bootstrap
+Name / class: Kertiikasri a/p Ramesh (DIT2H)
+
+Part    | What changed with Bootstrap                               | Classes that did it
+Buttons | Styled padding, rounded corners, hover states, colors   | btn, btn-primary, btn-outline-*
+Card    | Boxed container with borders, header/body spacing       | card, card-header, card-body
+Table   | Clean cell padding, dividers, striping, hover rows      | table, table-striped, table-hover
+Grid    | Multi-column rows that stack cleanly on narrow screens  | container, row, col-*, g-*
+Navbar  | Horizontal bar that collapses into a mobile toggle menu | navbar, navbar-expand-*, navbar-toggler, collapse
+Alert   | Distinct status banner styling and spacing              | alert, alert-info / alert-warning
+Modal   | Centered dialog overlay with backdrop and close button  | modal, modal-dialog, modal-content, btn-close
+
+At phone width (375 px):
+- Plain blocks     : Stacked vertically, tight/unspaced edges, raw controls, occasional horizontal overflow
+- Bootstrap blocks : Clean side margins, stacked columns, readable spacing, collapsible nav
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+- Modal (open/close state, backdrop, focus/dismiss behavior) and the collapsible Navbar toggle (plus any interactive dropdowns/alerts if used).
+
+Which classes made the biggest difference, and why?
+- Grid classes (container, row, col-*) and navbar-expand-* made the biggest difference because they handle responsive reflow across 375 px mobile and desktop viewports without writing custom media queries from scratch.
+
+One situation where Bootstrap might not be the best choice:
+- A tiny static page or a highly custom brand/art-directed layout where overriding Bootstrap defaults takes more effort than writing small, purpose-built CSS—or when minimizing bundle weight matters most.
